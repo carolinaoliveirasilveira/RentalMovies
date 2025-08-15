@@ -1,4 +1,4 @@
-package br.com.RentalMovies.rental_service
+package br.com.RentalMovies.rental
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication

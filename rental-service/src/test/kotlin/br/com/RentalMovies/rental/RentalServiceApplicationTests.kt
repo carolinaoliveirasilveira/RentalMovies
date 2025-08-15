@@ -1,4 +1,4 @@
-package br.com.RentalMovies.rental_service
+package br.com.RentalMovies.rental
 
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest
